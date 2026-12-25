@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dshVersion": "0.3.0-rc.4",
+ "dshVersion": "0.3.0-rc.5",
  "dictionaries": {
   "account.notifications": {
    "close": "关闭"
